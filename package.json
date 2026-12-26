@@ -55,7 +55,7 @@
     "react-native": "0.83.1",
     "react-test-renderer": "19.2.3",
     "release-patch": "^1.0.0",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   },
   "peerDependencies": {
     "react": ">=18.3.0",
