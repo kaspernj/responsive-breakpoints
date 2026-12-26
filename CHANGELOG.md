@@ -1,5 +1,7 @@
 # Changelog
 
+- Add `Row`, `Col` and `Container` via `responsive-breakpoints/grid` for native and web layouts.
+
 - Add a TypeScript-based `typecheck` script for JS checking.
 - Add ESLint with the jsdoc plugin and a default lint script.
 - Add a TypeScript build script that emits compiled JS to `build/`.
